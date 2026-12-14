@@ -1,25 +1,54 @@
-# War-Digital-em-C
-Este projeto é uma versão digital simplificada do clássico jogo War, desenvolvida inteiramente em Linguagem C. O objetivo foi consolidar conhecimentos avançados de programação, como gerenciamento manual de memória, ponteiros e estruturação modular de sistemas.
+# War Digital em C
 
-#Conceitos Aplicados
+Versão digital simplificada do clássico jogo War, desenvolvida em **Linguagem C** para consolidar fundamentos de programação: structs, ponteiros, alocação dinâmica de memória e organização do código em funções.
 
-Para o desenvolvimento desta aplicação, apliquei conceitos fundamentais de Ciência da Computação:
+## Conceitos aplicados
 
-Estruturas de Dados (Structs): Utilizadas para modelar os territórios (nome, cor e exército).
+- **Structs:** modelagem dos territórios (nome, cor e quantidade de exércitos).
+- **Alocação dinâmica:** uso de `malloc`/`calloc` para criar o mapa conforme a quantidade de territórios escolhida pelo usuário.
+- **Ponteiros e passagem por referência:** manipulação direta dos dados nas funções de cadastro e ataque.
+- **Organização em funções:** cadastro, exibição, ataque e verificação de missão.
+- **Aleatoriedade:** simulação de dados de batalha com `srand` e `rand`.
 
-Alocação Dinâmica de Memória: Uso de malloc e calloc para criar o mapa conforme a escolha do usuário, garantindo eficiência no uso dos recursos.
+## Funcionalidades
 
-Ponteiros e Passagem por Referência: Essenciais para a manipulação direta dos dados nas funções de ataque e cadastro, sem a criação de cópias desnecessárias na memória.
+- Mapa customizável: o usuário define quantos territórios o jogo terá.
+- Ataque baseado em rolagem de dados (1–6).
+- Dominação de território: quem vence assume a cor do defensor e transfere metade das tropas.
+- Missões estratégicas sorteadas no início do jogo.
+- Validação que impede ataques entre territórios da mesma cor.
 
-Modularização: Código organizado em funções distintas (cadastro, exibição, ataque, verificação de missão) para facilitar a manutenção e escalabilidade.
+## Estrutura
 
-Lógica Aleatória: Implementação de simulação de dados de batalha utilizando srand e rand.
+```text
+War-Digital-em-C/
+├── README.md
+├── LICENSE
+└── Projeto C/
+    └── war_game.c
+```
 
-#Funcionalidades
+## Como compilar e executar
 
-Mapa Customizável: O usuário define quantos territórios o jogo terá.
-Sistema de Ataque Realista: Cálculo de vitória baseado em rolagem de dados (1-6).
-Dominação de Território: Se o atacante vence, ele assume a cor do defensor e transfere metade de suas tropas.
-Missões Estratégicas: Sorteio automático de missões no início do jogo.
+Pré-requisito: um compilador C, como o GCC.
 
-Validação de Regras: Impede ataques entre territórios da mesma cor.
+```bash
+git clone https://github.com/fox5711n/War-Digital-em-C.git
+cd War-Digital-em-C
+gcc "Projeto C/war_game.c" -o war
+./war
+```
+
+No Windows, o executável gerado será `war.exe`; execute com `.\war.exe` no PowerShell ou `war.exe` no Prompt de Comando.
+
+## Tecnologias
+
+Linguagem C · structs · ponteiros · alocação dinâmica de memória
+
+## Autor
+
+Victor Junior Alves da Silva Matos — estudante de Análise e Desenvolvimento de Sistemas (Estácio, conclusão prevista para dezembro de 2027).
+
+## Licença
+
+Este projeto está licenciado sob a [MIT License](LICENSE).
